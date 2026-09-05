@@ -9,7 +9,7 @@ const experience = [
     {
     role: "Software Engineering Intern",
     company: "Walee",
-    period: "2026 - Present",
+    period: "2026",
     details:
       "Working on real-world web development tasks, collaborating with the development team, improving frontend and backend features, debugging applications, and gaining practical experience with modern software development workflows.",
   },
