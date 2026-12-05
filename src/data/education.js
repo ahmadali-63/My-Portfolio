@@ -4,7 +4,7 @@ const education = [
     institution: "COMSATS University Islamabad, Sahiwal Campus",
     period: "2022 – Present",
     details:
-      "Currently pursuing BS Computer Science with a CGPA of 3.27/4.00. Building strong skills in Data Structures, Algorithms, Database Systems, Object-Oriented Programming, Software Engineering, and Full-Stack Web Development.",
+      "Currently pursuing BS Computer Science with a CGPA of 3.47/4.00. Building strong skills in Data Structures, Algorithms, Database Systems, Object-Oriented Programming, Software Engineering, and Full-Stack Web Development.",
   },
   {
     degree: "FSc (Pre-Engineering)",
