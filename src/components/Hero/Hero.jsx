@@ -56,7 +56,7 @@
             <div className="hero-social">
 
                 <a
-                href="https://github.com/ahmadaliolpak-stack"
+                href="https://github.com/ahmadali-63"
                 target="_blank"
                 rel="noreferrer"
                 >

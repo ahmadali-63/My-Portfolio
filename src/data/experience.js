@@ -54,6 +54,38 @@ const experience = [
     details:
       "Managing project repositories using Git and GitHub, including version control, branching, commits, pull requests, and project documentation.",
   },
+
+  {
+    role: "SkillSwap Platform Developer",
+    company: "Personal Project",
+    period: "2026",
+    details:
+      "Developed a student skill exchange platform using HTML, CSS, JavaScript, and Bootstrap to facilitate collaborative learning and skill sharing among students.",
+  },
+
+  {
+    role: "Hospital Management System Developer",
+    company: "Personal Project",
+    period: "2026",
+    details:
+      "Built a comprehensive hospital management system using React.js, Node.js, Express.js, and MongoDB to streamline patient records, appointment scheduling, and medical history tracking.",
+  },
+
+  {
+    role: "TruthGuardian AI Developer",
+    company: "Personal Project",
+    period: "2026",
+    details:
+      "Implemented a machine learning-based fake news detection application using Python, Scikit-learn, and NLP techniques to classify news articles as real or fake.",
+  },
+
+  {
+    role: "Company Admin Panel Developer",
+    company: "Walee Company Project",
+    period: "2026",
+    details:
+      "Developed a company admin panel using React.js, Node.js, Express.js, and MongoDB to manage employees, tasks, and company profiles efficiently.",
+  },
 ];
 
 export default experience;

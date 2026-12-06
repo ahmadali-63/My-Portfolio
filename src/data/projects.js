@@ -26,11 +26,11 @@ const projects = [
   },
 
   {
-    title: "CryptoStego",
+    title: "company admin panel",
     description:
-      "A secure communication application using AES-256 encryption and LSB image steganography to hide encrypted messages inside images.",
-    tech: "Python, Flask, AES-256, LSB Steganography",
-    github: "https://github.com/ahmadaliolpak-stack/CryptoStego",
+      "in this project i have created a company admin panel where admin can manage his employees and their tasks and also he can manage his company profile.",
+    tech: "React.js, Node.js, Express.js, MongoDB, Socket.IO",
+    github: "https://github.com/ahmadali-63/Company_Admin_Panel",
   },
 
   {
@@ -40,6 +40,30 @@ const projects = [
     tech: "Python, Scikit-learn, Machine Learning, NLP",
     github: "https://github.com/ahmadaliolpak-stack/TruthGuardian-AI",
   },
+
+  {
+    title: "hospital management system",
+    description:
+      "A comprehensive hospital management system that streamlines patient records, appointment scheduling, and medical history tracking.",
+    tech: "React.js, Node.js, Express.js, MongoDB",
+    github: "https://github.com/ahmadali-63/Hospital-Management-System-",
+  },
+
+  {
+    title: "my portfolio website",
+    description:
+      "A personal portfolio website showcasing my skills, projects, and experience as a software developer.",
+    tech: "React.js, CSS, JavaScript",
+    github: "https://github.com/ahmadali-63/My-Portfolio",
+  },
+
+  {
+    title: "SkillSwap-Student-Skill-Exchange-Platform",
+    description:
+      "A platform that allows students to exchange skills and knowledge with each other, fostering a collaborative learning environment.",
+    tech: "HTML, CSS, JavaScript, Bootstrap,",
+    github: "https://github.com/ahmadali-63/SkillSwap-Student-Skill-Exchange-Platform",
+  }
 ];
 
 export default projects;
